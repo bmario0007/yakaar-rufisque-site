@@ -234,12 +234,15 @@ form.addEventListener('submit', async (event) => {
   submitButton.textContent = 'Envoi en cours…';
 
   try {
-    const response = await fetch(endpoint, {
+    // Google Apps Script exige le mode no-cors pour éviter les erreurs de redirection du navigateur
+    await fetch(endpoint, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(data),
+      mode: 'no-cors'
     });
-    if (!response.ok) throw new Error('Envoi impossible');
+    
+    // Si la requête ne lance pas d'erreur réseau, c'est que c'est bon (no-cors empêche de lire response.ok)
     note.textContent = 'Merci, votre message a bien été envoyé.';
     note.dataset.state = 'success';
     form.reset();
