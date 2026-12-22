@@ -749,9 +749,9 @@
 <div class="sticky-bar no-print">
   <div class="sticky-inner">
     <div class="pole-switcher" role="group" aria-label="Choisir votre pôle technique">
-      <button type="button" class="pole-btn" id="btnPole1" onclick="selectPole(1)">DT 1 · Pôle 1 (U5–U13)</button>
-      <button type="button" class="pole-btn" id="btnPole2" onclick="selectPole(2)">DT 2 · Pôle 2 (U14–U16)</button>
-      <button type="button" class="pole-btn" id="btnPole3" onclick="selectPole(3)">DT 3 · Pôle 3 (U17–U19)</button>
+      <button type="button" class="pole-btn" id="btnPole1" onclick="selectPole(1)">Mr Ba · Pôle 1 (U5–U13)</button>
+      <button type="button" class="pole-btn" id="btnPole2" onclick="selectPole(2)">Mr Abass · Pôle 2 (U14–U16)</button>
+      <button type="button" class="pole-btn" id="btnPole3" onclick="selectPole(3)">Mr Boucounta · Pôle 3 (U17–U19)</button>
     </div>
     <div class="save-pill" id="saveStatus">
       <span class="save-dot"></span>
@@ -848,9 +848,9 @@
           <div class="field">
             <label>Pôle Technique sous responsabilité *</label>
             <div class="check-box">
-              <label class="chk"><input type="checkbox" id="pole_1" name="pole" value="Pôle 1 (U5–U13)"> <strong>Pôle 1</strong> — U5 à U13 (Initiation &amp; Formation)</label>
-              <label class="chk"><input type="checkbox" id="pole_2" name="pole" value="Pôle 2 (U14–U16)"> <strong>Pôle 2</strong> — U14 à U16 (Perfectionnement)</label>
-              <label class="chk"><input type="checkbox" id="pole_3" name="pole" value="Pôle 3 (U17–U19)"> <strong>Pôle 3</strong> — U17 à U19 (Compétition)</label>
+              <label class="chk"><input type="checkbox" id="pole_1" name="pole" value="Pôle 1 (U5–U13) — Mr Ba"> <strong>Pôle 1</strong> (U5–U13) — Mr Ba</label>
+              <label class="chk"><input type="checkbox" id="pole_2" name="pole" value="Pôle 2 (U14–U16) — Mr Abass"> <strong>Pôle 2</strong> (U14–U16) — Mr Abass</label>
+              <label class="chk"><input type="checkbox" id="pole_3" name="pole" value="Pôle 3 (U17–U19) — Mr Boucounta"> <strong>Pôle 3</strong> (U17–U19) — Mr Boucounta</label>
             </div>
           </div>
 
@@ -1183,19 +1183,19 @@
             <div class="sig-card">
               <h4>Directeur Technique 1</h4>
               <div class="sig-pole">Pôle 1 — U5 à U13</div>
-              <input class="cell-inp" type="text" id="sig_dt1" name="sig_dt1" placeholder="Nom &amp; Prénom">
+              <input class="cell-inp" type="text" id="sig_dt1" name="sig_dt1" value="Mr Ba">
               <div class="sig-pad">Visa / Signature</div>
             </div>
             <div class="sig-card gold">
               <h4>Directeur Technique 2</h4>
               <div class="sig-pole">Pôle 2 — U14 à U16</div>
-              <input class="cell-inp" type="text" id="sig_dt2" name="sig_dt2" placeholder="Nom &amp; Prénom">
+              <input class="cell-inp" type="text" id="sig_dt2" name="sig_dt2" value="Mr Abass">
               <div class="sig-pad">Visa / Signature</div>
             </div>
             <div class="sig-card orange">
               <h4>Directeur Technique 3</h4>
               <div class="sig-pole">Pôle 3 — U17 à U19</div>
-              <input class="cell-inp" type="text" id="sig_dt3" name="sig_dt3" placeholder="Nom &amp; Prénom">
+              <input class="cell-inp" type="text" id="sig_dt3" name="sig_dt3" value="Mr Boucounta">
               <div class="sig-pad">Visa / Signature</div>
             </div>
           </div>
@@ -1482,16 +1482,24 @@
     window._toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
   }
 
+  const POLE_DTS = {
+    1: 'Mr Ba',
+    2: 'Mr Abass',
+    3: 'Mr Boucounta'
+  };
+
   window.selectPole = function(n) {
     [1, 2, 3].forEach(k => {
       document.getElementById('btnPole' + k).classList.toggle('active', k === n);
       document.getElementById('pole_' + k).checked = (k === n);
     });
+    const nomInput = document.getElementById('dt_nom');
+    if (nomInput) nomInput.value = POLE_DTS[n] || '';
     document.querySelectorAll('input[name="cat"]').forEach(cb => {
       cb.checked = POLE_CATS[n].includes(cb.value);
     });
     saveDraft();
-    showToast(`Pôle ${n} sélectionné (${POLE_CATS[n][0]} à ${POLE_CATS[n][POLE_CATS[n].length - 1]})`);
+    showToast(`${POLE_DTS[n]} — Pôle ${n} (${POLE_CATS[n][0]} à ${POLE_CATS[n][POLE_CATS[n].length - 1]}) sélectionné`);
   };
 
   function val(name) {
@@ -1838,6 +1846,10 @@
 
   // Init
   loadDraft();
+  const urlPole = parseInt(new URLSearchParams(window.location.search).get('pole'), 10);
+  if ([1, 2, 3].includes(urlPole) && !document.getElementById('dt_nom').value) {
+    selectPole(urlPole);
+  }
 })();
 </script>
 </body>
