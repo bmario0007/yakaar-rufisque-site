@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expression de Besoins — Direction Technique | Yakaar de Rufisque</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Formulaire officiel d'expression de besoins pour les 3 Directeurs Techniques de l'École de Football Yakaar de Rufisque.">
+<link rel="icon" href="assets/images/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green-900: #082D1B;
+    --green-800: #0B3D24;
+    --green-700: #15633A;
+    --green-soft: #EBF4EE;
+    --gold-500: #E8B51A;
+    --gold-600: #B58110;
+    --orange-500: #D9531E;
+    --orange-600: #BC4314;
+    --sand-050: #FAF7F0;
+    --sand-100: #F2ECE0;
+    --line: #D5CDBA;
+    --line-strong: #B8AF9B;
+    --ink-900: #1C1B17;
+    --ink-600: #5A5649;
+    --ink-400: #878170;
+    --whatsapp: #188B44;
+    --whatsapp-hover: #137237;
+    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --font-body: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    --radius: 10px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink-900);
+    background: var(--sand-100);
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 92px;
+  }
+
+  /* ---------- TOP STICKY STATUS BAR ---------- */
+  .sticky-bar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: rgba(8, 45, 27, 0.96);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    border-bottom: 2px solid var(--gold-500);
+    padding: 8px 14px;
+  }
+  .sticky-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .save-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #DCECE2;
+  }
+  .save-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #38D36B;
+    display: inline-block;
+  }
+  .pole-switcher {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .pole-btn {
+    border: 1px solid rgba(232, 181, 26, 0.45);
+    background: rgba(255, 255, 255, 0.08);
+    color: #F4EFE2;
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pole-btn:hover { background: rgba(255, 255, 255, 0.16); }
+  .pole-btn.active {
+    background: var(--gold-500);
+    color: var(--green-900);
+    border-color: var(--gold-500);
+    font-weight: 700;
+  }
+
+  /* ---------- MAIN DOCUMENT WRAPPER ---------- */
+  .doc-wrap {
+    max-width: 960px;
+    margin: 18px auto 0;
+    padding: 0 12px;
+  }
+  .sheet {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(8, 45, 27, 0.11);
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+
+  /* ---------- CLUB HERO HEADER ---------- */
+  .club-hero {
+    background: linear-gradient(135deg, var(--green-900) 0%, var(--green-800) 58%, var(--green-700) 100%);
+    color: #fff;
+    padding: 20px 22px;
+    border-bottom: 5px solid var(--gold-500);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .club-hero::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    right: 0;
+    width: 32%;
+    height: 5px;
+    background: var(--orange-500);
+  }
+  .club-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1;
+    min-width: 240px;
+  }
+  .logo-badge {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #fff;
+    padding: 3px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.32);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .logo-badge img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    transform: scale(1.06);
+    display: block;
+  }
+  .club-eyebrow {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    color: var(--gold-500);
+    margin-bottom: 3px;
+  }
+  .club-name {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 3.2vw, 1.85rem);
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.1;
+    color: #fff;
+  }
+  .club-motto {
+    font-size: 12.5px;
+    color: #E0EFE6;
+    font-style: italic;
+    margin: 4px 0 0;
+  }
+  .meta-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(232, 181, 26, 0.45);
+    border-radius: 8px;
+    padding: 9px 13px;
+    font-size: 12px;
+    line-height: 1.5;
+    min-width: 195px;
+  }
+  .meta-card strong { color: var(--gold-500); }
+
+  /* ---------- SHEET BODY ---------- */
+  .sheet-body {
+    padding: 20px 22px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .title-banner {
+    background: var(--sand-050);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--orange-500);
+    border-radius: 8px;
+    padding: 13px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .title-banner h1 {
+    font-family: var(--font-display);
+    font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+    color: var(--green-800);
+    margin: 0 0 3px;
+  }
+  .title-banner p {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--ink-600);
+  }
+  .pill-dt {
+    background: var(--green-800);
+    color: var(--gold-500);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .guide-box {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--gold-500);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 12.8px;
+    color: var(--ink-900);
+  }
+  .guide-box p { margin: 0 0 8px; }
+  .prio-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    align-items: center;
+    padding-top: 8px;
+    border-top: 1px dashed var(--line);
+    font-size: 12px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 11px;
+  }
+  .badge-p1 { background: var(--orange-500); color: #fff; }
+  .badge-p2 { background: var(--gold-500); color: var(--green-900); }
+  .badge-p3 { background: var(--green-soft); color: var(--green-800); border: 1px solid #9EC3AC; }
+
+  /* ---------- SECTIONS ---------- */
+  .sec-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .sec-head {
+    background: linear-gradient(90deg, var(--green-800) 0%, #145433 100%);
+    color: #fff;
+    padding: 9px 14px;
+    border-bottom: 3px solid var(--gold-500);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .sec-head-left {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .sec-num {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--gold-500);
+    color: var(--green-900);
+    font-weight: 800;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .sec-title {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.45px;
+  }
+  .sec-sub {
+    font-size: 11.5px;
+    color: #D7E8DD;
+    font-style: italic;
+  }
+  .sec-body {
+    padding: 14px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .sub-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--green-700);
+    border-left: 3.5px solid var(--gold-500);
+    padding-left: 8px;
+    margin: 4px 0 0;
+  }
+
+  /* ---------- FORM CONTROLS ---------- */
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; }
+
+  .field > label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.35px;
+    color: var(--green-800);
+    margin-bottom: 4px;
+  }
+  .inp, .ta, .sel {
+    width: 100%;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: var(--ink-900);
+    background: var(--sand-050);
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    padding: 8px 10px;
+    transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+  }
+  .ta { resize: vertical; min-height: 64px; }
+  .inp:focus, .ta:focus, .sel:focus {
+    outline: none;
+    background: #fff;
+    border-color: var(--green-700);
+    box-shadow: 0 0 0 3px rgba(21, 99, 58, 0.14);
+  }
+
+  .check-box {
+    background: var(--sand-050);
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    padding: 9px 11px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    align-items: center;
+  }
+  .chk {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .chk input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--green-800);
+    cursor: pointer;
+    margin: 0;
+  }
+
+  /* ---------- RESPONSIVE TABLES (DESKTOP TABLE / MOBILE STACKED CARDS) ---------- */
+  .tbl-wrap { width: 100%; }
+  table.data-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.8px;
+  }
+  table.data-tbl thead th {
+    background: var(--green-soft);
+    color: var(--green-800);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    padding: 8px 7px;
+    border: 1px solid var(--line-strong);
+    text-align: left;
+  }
+  table.data-tbl thead th.center { text-align: center; }
+  table.data-tbl tbody td {
+    border: 1px solid var(--line);
+    padding: 6px 7px;
+    vertical-align: middle;
+  }
+  table.data-tbl tbody tr:nth-child(even) { background: #FCFBF7; }
+  .item-label { font-weight: 600; color: var(--ink-900); display: block; }
+  .item-hint { font-size: 11.5px; color: var(--ink-600); display: block; }
+
+  .cell-inp {
+    width: 100%;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--ink-900);
+    background: #fff;
+    border: 1px solid #DDD6C5;
+    border-radius: 5px;
+    padding: 5px 7px;
+  }
+  .cell-inp:focus {
+    outline: none;
+    border-color: var(--green-700);
+    box-shadow: 0 0 0 2px rgba(21, 99, 58, 0.14);
+  }
+  .cell-inp.center { text-align: center; }
+  .cell-inp.right { text-align: right; font-variant-numeric: tabular-nums; }
+
+  .prio-sel {
+    width: 100%;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 5px;
+    padding: 5px 6px;
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    color: var(--ink-900);
+    cursor: pointer;
+  }
+  .prio-sel.p1 { background: var(--orange-500); color: #fff; border-color: var(--orange-500); }
+  .prio-sel.p2 { background: var(--gold-500); color: var(--green-900); border-color: var(--gold-600); }
+  .prio-sel.p3 { background: var(--green-soft); color: var(--green-800); border-color: #9EC3AC; }
+
+  .total-bar {
+    background: var(--green-800);
+    color: #fff;
+    border-radius: 6px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+  }
+  .total-bar span { color: var(--gold-500); font-weight: 700; font-size: 12.5px; text-transform: uppercase; }
+  .total-bar strong { font-size: 16px; font-variant-numeric: tabular-nums; }
+
+  /* ---------- SIGNATURES ---------- */
+  .sig-card {
+    border: 1px solid var(--line-strong);
+    border-top: 4px solid var(--green-700);
+    border-radius: 8px;
+    padding: 11px 12px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .sig-card.gold { border-top-color: var(--gold-500); }
+  .sig-card.orange { border-top-color: var(--orange-500); }
+  .sig-card h4 {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--green-800);
+    text-transform: uppercase;
+  }
+  .sig-pole { font-size: 11.5px; color: var(--ink-600); margin-top: -4px; }
+  .sig-pad {
+    height: 44px;
+    border: 1px dashed var(--line-strong);
+    background: var(--sand-050);
+    border-radius: 5px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 4px 7px;
+    font-size: 10.5px;
+    color: var(--ink-400);
+    font-style: italic;
+  }
+
+  /* ---------- ACTION / SEND PANEL ---------- */
+  .action-panel {
+    background: linear-gradient(135deg, #09351F 0%, #0E4B2B 100%);
+    color: #fff;
+    border-radius: 10px;
+    padding: 18px;
+    border: 2px solid var(--gold-500);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .action-panel h3 {
+    font-family: var(--font-display);
+    margin: 0;
+    font-size: 17px;
+    color: var(--gold-500);
+  }
+  .action-panel p {
+    margin: 0;
+    font-size: 13px;
+    color: #E3F0E8;
+  }
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 11px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.12s ease, opacity 0.15s ease, background 0.15s ease;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn-wa { background: #25D366; color: #052814; flex: 1 1 240px; }
+  .btn-wa:hover { background: #20BD5A; }
+  .btn-copy { background: var(--gold-500); color: var(--green-900); flex: 1 1 170px; }
+  .btn-copy:hover { background: #D7A512; }
+  .btn-pdf { background: var(--orange-500); color: #fff; flex: 1 1 170px; }
+  .btn-pdf:hover { background: var(--orange-600); }
+  .btn-ghost {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    font-size: 12.5px;
+    padding: 8px 14px;
+  }
+  .btn-ghost:hover { background: rgba(255, 255, 255, 0.2); }
+
+  /* ---------- FLOATING MOBILE BAR ---------- */
+  .bottom-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 70;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(8px);
+    border-top: 2px solid var(--green-800);
+    padding: 9px 14px;
+    box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.12);
+  }
+  .bottom-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .bottom-stats {
+    font-size: 12px;
+    color: var(--ink-600);
+  }
+  .bottom-stats strong { color: var(--green-800); }
+  .bottom-actions { display: flex; gap: 8px; }
+  .bottom-actions .btn { padding: 9px 14px; font-size: 12.8px; flex: none; }
+
+  /* ---------- PREVIEW MODAL ---------- */
+  dialog.preview-modal {
+    width: min(680px, 94vw);
+    border: 2px solid var(--green-800);
+    border-radius: 12px;
+    padding: 0;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  }
+  dialog.preview-modal::backdrop { background: rgba(8, 45, 27, 0.65); }
+  .modal-head {
+    background: var(--green-800);
+    color: #fff;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 3px solid var(--gold-500);
+  }
+  .modal-head h4 { margin: 0; font-size: 14px; color: var(--gold-500); }
+  .modal-close {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .modal-body { padding: 14px 16px; max-height: 60vh; overflow-y: auto; }
+  .modal-pre {
+    margin: 0;
+    white-space: pre-wrap;
+    font-family: var(--font-body);
+    font-size: 12.8px;
+    line-height: 1.5;
+    background: var(--sand-050);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px;
+    color: var(--ink-900);
+  }
+  .modal-foot {
+    padding: 11px 16px;
+    background: var(--sand-050);
+    border-top: 1px solid var(--line);
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+
+  .toast {
+    position: fixed;
+    top: 64px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-16px);
+    background: var(--green-900);
+    color: var(--gold-500);
+    border: 1px solid var(--gold-500);
+    padding: 9px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.22s ease;
+    z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .club-footer {
+    background: var(--green-800);
+    color: #D7E8DD;
+    padding: 12px 20px;
+    font-size: 11.5px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    border-top: 4px solid var(--gold-500);
+  }
+  .club-footer strong { color: #fff; }
+
+  /* ---------- MOBILE RESPONSIVE STACKING (< 740px) ---------- */
+  @media (max-width: 740px) {
+    body { padding-bottom: 108px; }
+    .doc-wrap { padding: 0 8px; margin-top: 10px; }
+    .club-hero { padding: 15px 14px; }
+    .logo-badge { width: 58px; height: 58px; }
+    .meta-card { width: 100%; min-width: 0; }
+    .sheet-body { padding: 14px 12px 20px; gap: 15px; }
+    .sec-body { padding: 12px 11px; }
+    .sec-sub { display: none; }
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    .grid-4.compact-2 { grid-template-columns: repeat(2, 1fr); }
+
+    /* Convert wide tables into clean stacked input cards on mobile */
+    table.data-tbl thead { display: none; }
+    table.data-tbl, table.data-tbl tbody, table.data-tbl tr, table.data-tbl td {
+      display: block;
+      width: 100%;
+    }
+    table.data-tbl tr {
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      background: #fff !important;
+    }
+    table.data-tbl td {
+      border: none;
+      padding: 4px 0;
+    }
+    table.data-tbl td[data-label]::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--green-800);
+      margin-bottom: 2px;
+    }
+    table.data-tbl td.m-title {
+      padding-bottom: 6px;
+      margin-bottom: 4px;
+      border-bottom: 1px dashed var(--line);
+    }
+    .bottom-inner { flex-direction: column; align-items: stretch; gap: 6px; }
+    .bottom-stats { text-align: center; }
+    .bottom-actions { justify-content: stretch; }
+    .bottom-actions .btn { flex: 1; }
+  }
+
+  /* ---------- PRINT / SAVE AS PDF ---------- */
+  @media print {
+    @page { size: A4 portrait; margin: 12mm; }
+    body { background: #fff !important; padding-bottom: 0 !important; font-size: 9pt; }
+    .sticky-bar, .bottom-bar, .action-panel, .no-print, .toast { display: none !important; }
+    .doc-wrap { max-width: 100%; margin: 0; padding: 0; }
+    .sheet { box-shadow: none; border: none; border-radius: 0; }
+    .sec-card { break-inside: avoid-page; margin-bottom: 10px; }
+    .inp, .ta, .sel, .cell-inp, .prio-sel { border-color: #B8AF9B !important; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Barre supérieure sticky : sélection rapide du Pôle + statut sauvegarde -->
+<div class="sticky-bar no-print">
+  <div class="sticky-inner">
+    <div class="pole-switcher" role="group" aria-label="Choisir votre pôle technique">
+      <button type="button" class="pole-btn" id="btnPole1" onclick="selectPole(1)">DT 1 · Pôle 1 (U5–U13)</button>
+      <button type="button" class="pole-btn" id="btnPole2" onclick="selectPole(2)">DT 2 · Pôle 2 (U14–U16)</button>
+      <button type="button" class="pole-btn" id="btnPole3" onclick="selectPole(3)">DT 3 · Pôle 3 (U17–U19)</button>
+    </div>
+    <div class="save-pill" id="saveStatus">
+      <span class="save-dot"></span>
+      <span>Sauvegarde auto active</span>
+    </div>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="sheet">
+
+    <!-- EN-TÊTE OFFICIEL YAKAAR DE RUFISQUE -->
+    <header class="club-hero">
+      <div class="club-brand">
+        <div class="logo-badge">
+          <img src="assets/images/logo.png" alt="Logo Yakaar de Rufisque">
+        </div>
+        <div>
+          <div class="club-eyebrow">École de Football · Académie Sportive · Étude &amp; Formation</div>
+          <h2 class="club-name">YAKAAR DE RUFISQUE</h2>
+          <p class="club-motto">« Plus qu'un Club, Un Avenir ! » — Catégories U5 à U19 · Rufisque, Sénégal</p>
+        </div>
+      </div>
+      <div class="meta-card">
+        <div><strong>Réf. :</strong> YKR-DT-EDB-2026</div>
+        <div><strong>Saison :</strong> 2026 – 2027</div>
+        <div><strong>Public :</strong> 3 Directeurs Techniques</div>
+        <div><strong>Direction :</strong> +221 71 088 99 99</div>
+      </div>
+    </header>
+
+    <form id="needsForm" class="sheet-body" novalidate>
+
+      <!-- BANDEAU TITRE -->
+      <div class="title-banner">
+        <div>
+          <h1>DOCUMENT D'EXPRESSION DE BESOINS</h1>
+          <p>Recensement opérationnel, matériel, humain, logistique, médical et sportif des Pôles Techniques</p>
+        </div>
+        <span class="pill-dt">Direction Technique (×3)</span>
+      </div>
+
+      <!-- CONSIGNES & LÉGENDE -->
+      <div class="guide-box">
+        <p><strong>Consignes :</strong> Sélectionnez votre pôle en haut, renseignez uniquement les lignes qui concernent vos besoins (tout se sauvegarde automatiquement sur votre téléphone/ordinateur), puis cliquez sur <strong>« Envoyer sur WhatsApp à la Direction »</strong> en bas de page.</p>
+        <div class="prio-legend">
+          <strong>Priorités :</strong>
+          <span><span class="badge badge-p1">P1</span> Urgent (immédiat / bloquant)</span>
+          <span><span class="badge badge-p2">P2</span> Important (1 à 3 mois)</span>
+          <span><span class="badge badge-p3">P3</span> Souhaitable (moyen terme)</span>
+        </div>
+      </div>
+
+      <!-- ==================== SECTION 1 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">1</span>
+            <h3 class="sec-title">Identification du Directeur Technique &amp; Périmètre du Pôle</h3>
+          </div>
+          <span class="sec-sub">Obligatoire</span>
+        </div>
+        <div class="sec-body">
+          <div class="grid-3">
+            <div class="field">
+              <label for="dt_nom">Nom &amp; Prénom(s) du Directeur Technique *</label>
+              <input class="inp" type="text" id="dt_nom" name="dt_nom" placeholder="Ex. Coach Mamadou Diop">
+            </div>
+            <div class="field">
+              <label for="dt_tel">Téléphone / WhatsApp</label>
+              <input class="inp" type="tel" id="dt_tel" name="dt_tel" placeholder="+221 77 ...">
+            </div>
+            <div class="field">
+              <label for="dt_date">Date de remplissage</label>
+              <input class="inp" type="date" id="dt_date" name="dt_date">
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="field">
+              <label for="dt_email">Adresse Email</label>
+              <input class="inp" type="email" id="dt_email" name="dt_email" placeholder="nom@exemple.com">
+            </div>
+            <div class="field">
+              <label for="dt_licence">Diplôme / Licence CAF</label>
+              <input class="inp" type="text" id="dt_licence" name="dt_licence" placeholder="Ex. Licence CAF B / C / D">
+            </div>
+            <div class="field">
+              <label for="dt_saison">Saison sportive</label>
+              <input class="inp" type="text" id="dt_saison" name="dt_saison" value="Saison 2026 – 2027">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Pôle Technique sous responsabilité *</label>
+            <div class="check-box">
+              <label class="chk"><input type="checkbox" id="pole_1" name="pole" value="Pôle 1 (U5–U13)"> <strong>Pôle 1</strong> — U5 à U13 (Initiation &amp; Formation)</label>
+              <label class="chk"><input type="checkbox" id="pole_2" name="pole" value="Pôle 2 (U14–U16)"> <strong>Pôle 2</strong> — U14 à U16 (Perfectionnement)</label>
+              <label class="chk"><input type="checkbox" id="pole_3" name="pole" value="Pôle 3 (U17–U19)"> <strong>Pôle 3</strong> — U17 à U19 (Compétition)</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Catégories encadrées dans votre pôle</label>
+            <div class="check-box" id="catBox"></div>
+          </div>
+
+          <div class="grid-4 compact-2">
+            <div class="field">
+              <label for="eff_actuel">Effectif actuel</label>
+              <input class="inp" type="number" min="0" id="eff_actuel" name="eff_actuel" placeholder="Nb joueurs">
+            </div>
+            <div class="field">
+              <label for="eff_cible">Effectif cible</label>
+              <input class="inp" type="number" min="0" id="eff_cible" name="eff_cible" placeholder="Objectif">
+            </div>
+            <div class="field">
+              <label for="nb_coachs">Éducateurs encadrés</label>
+              <input class="inp" type="number" min="0" id="nb_coachs" name="nb_coachs" placeholder="Nb coachs">
+            </div>
+            <div class="field">
+              <label for="nb_seances">Séances / sem.</label>
+              <input class="inp" type="number" min="0" id="nb_seances" name="nb_seances" placeholder="Ex. 3">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Site(s) d'entraînement utilisé(s)</label>
+            <div class="check-box">
+              <label class="chk"><input type="checkbox" name="site" value="Complexe Paco Boy"> Complexe Paco Boy</label>
+              <label class="chk"><input type="checkbox" name="site" value="Stade Alioune Diop"> Stade Alioune Diop</label>
+              <label class="chk"><input type="checkbox" name="site" value="Terrain annexe Yakaar"> Terrain annexe Yakaar</label>
+              <input class="cell-inp" style="width: 190px;" type="text" id="site_autre" name="site_autre" placeholder="Autre site...">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="diagnostic">Diagnostic synthétique du Pôle (constats clés &amp; objectifs de la saison)</label>
+            <textarea class="ta" id="diagnostic" name="diagnostic" placeholder="Résumez en quelques lignes la situation actuelle de votre pôle et vos objectifs prioritaires..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 2 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">2</span>
+            <h3 class="sec-title">Matériel Pédagogique &amp; Équipement d'Entraînement</h3>
+          </div>
+          <span class="sec-sub">Inventaire &amp; besoins terrain</span>
+        </div>
+        <div class="sec-body">
+          <div class="tbl-wrap">
+            <table class="data-tbl">
+              <thead>
+                <tr>
+                  <th style="width: 31%;">Désignation / Article</th>
+                  <th class="center" style="width: 11%;">Stock actuel</th>
+                  <th class="center" style="width: 12%;">Qté demandée</th>
+                  <th class="center" style="width: 18%;">Priorité</th>
+                  <th style="width: 28%;">Observations / Précisions</th>
+                </tr>
+              </thead>
+              <tbody id="matBody"></tbody>
+            </table>
+          </div>
+          <div class="field">
+            <label for="mat_notes">Précisions sur l'état du matériel existant (pertes, usure, stockage)</label>
+            <textarea class="ta" id="mat_notes" name="mat_notes" rows="2" placeholder="Commentaires éventuels..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 3 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">3</span>
+            <h3 class="sec-title">Tenues, Maillots &amp; Équipements (Joueurs &amp; Staff)</h3>
+          </div>
+          <span class="sec-sub">Dotation club</span>
+        </div>
+        <div class="sec-body">
+          <div class="tbl-wrap">
+            <table class="data-tbl">
+              <thead>
+                <tr>
+                  <th style="width: 28%;">Article / Équipement</th>
+                  <th style="width: 17%;">Bénéficiaires</th>
+                  <th style="width: 15%;">Tailles (Enf. / S–3XL)</th>
+                  <th class="center" style="width: 9%;">Qté</th>
+                  <th class="center" style="width: 16%;">Priorité</th>
+                  <th style="width: 15%;">Observations</th>
+                </tr>
+              </thead>
+              <tbody id="tenuesBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 4 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">4</span>
+            <h3 class="sec-title">Ressources Humaines, Encadrement &amp; Formation Technique</h3>
+          </div>
+          <span class="sec-sub">Staff &amp; licences CAF</span>
+        </div>
+        <div class="sec-body">
+          <div class="sub-title">4.1 Renforcement du staff technique</div>
+          <div class="tbl-wrap">
+            <table class="data-tbl">
+              <thead>
+                <tr>
+                  <th style="width: 28%;">Poste / Fonction</th>
+                  <th style="width: 14%;">Catégorie(s)</th>
+                  <th class="center" style="width: 9%;">Actuel</th>
+                  <th class="center" style="width: 10%;">Besoin +</th>
+                  <th style="width: 23%;">Profil / Licence souhaitée</th>
+                  <th class="center" style="width: 16%;">Priorité</th>
+                </tr>
+              </thead>
+              <tbody id="rhBody"></tbody>
+            </table>
+          </div>
+
+          <div class="sub-title">4.2 Formation &amp; perfectionnement des éducateurs</div>
+          <div class="check-box">
+            <label class="chk"><input type="checkbox" name="formation" value="Licence CAF D"> Licence CAF D</label>
+            <label class="chk"><input type="checkbox" name="formation" value="Licence CAF C"> Licence CAF C</label>
+            <label class="chk"><input type="checkbox" name="formation" value="Licence CAF B"> Licence CAF B</label>
+            <label class="chk"><input type="checkbox" name="formation" value="Atelier méthodologie Yakaar"> Atelier méthodologie Yakaar</label>
+            <label class="chk"><input type="checkbox" name="formation" value="Secourisme sportif"> Secourisme sportif</label>
+            <label class="chk"><input type="checkbox" name="formation" value="Formation plateforme AFAM"> Formation plateforme AFAM</label>
+          </div>
+          <div class="field">
+            <label for="form_notes">Détails formation (éducateurs concernés, calendrier souhaité)</label>
+            <textarea class="ta" id="form_notes" name="form_notes" rows="2" placeholder="Précisez les besoins en formation..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 5 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">5</span>
+            <h3 class="sec-title">Infrastructures, Terrains &amp; Logistique</h3>
+          </div>
+          <span class="sec-sub">Terrains, Bus Yakaar &amp; Internat</span>
+        </div>
+        <div class="sec-body">
+          <div class="sub-title">5.1 Terrains, créneaux &amp; installations</div>
+          <div class="tbl-wrap">
+            <table class="data-tbl">
+              <thead>
+                <tr>
+                  <th style="width: 30%;">Domaine / Installation</th>
+                  <th class="center" style="width: 16%;">État actuel</th>
+                  <th style="width: 38%;">Besoin précis exprimé</th>
+                  <th class="center" style="width: 16%;">Priorité</th>
+                </tr>
+              </thead>
+              <tbody id="infraBody"></tbody>
+            </table>
+          </div>
+
+          <div class="sub-title">5.2 Transport (Bus Yakaar), Hébergement &amp; Hydratation</div>
+          <div class="grid-2">
+            <div class="field">
+              <label for="log_bus">Transport (Bus Yakaar — ramassage &amp; matchs)</label>
+              <textarea class="ta" id="log_bus" name="log_bus" rows="2" placeholder="Points de ramassage, horaires, déplacements matchs..."></textarea>
+            </div>
+            <div class="field">
+              <label for="log_heb">Hébergement / Internat &amp; Hydratation / Collations</label>
+              <textarea class="ta" id="log_heb" name="log_heb" rows="2" placeholder="Internat, packs d'eau, collations jours de match..."></textarea>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 6 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">6</span>
+            <h3 class="sec-title">Suivi Médical, Sécurité &amp; Volet « Étude &amp; Formation »</h3>
+          </div>
+          <span class="sec-sub">Santé &amp; suivi scolaire</span>
+        </div>
+        <div class="sec-body">
+          <div class="sub-title">6.1 Besoins médicaux &amp; sécurité sur les terrains</div>
+          <div class="tbl-wrap">
+            <table class="data-tbl">
+              <thead>
+                <tr>
+                  <th style="width: 34%;">Besoin médical / sécurité</th>
+                  <th class="center" style="width: 13%;">Disponible ?</th>
+                  <th style="width: 37%;">Quantité / Détail du besoin</th>
+                  <th class="center" style="width: 16%;">Priorité</th>
+                </tr>
+              </thead>
+              <tbody id="medBody"></tbody>
+            </table>
+          </div>
+
+          <div class="sub-title">6.2 Accompagnement scolaire &amp; social (« Étude &amp; Formation »)</div>
+          <div class="check-box">
+            <label class="chk"><input type="checkbox" name="scolaire" value="Suivi bulletins scolaires"> Suivi bulletins scolaires</label>
+            <label class="chk"><input type="checkbox" name="scolaire" value="Aménagement examens (CFEE/BFEM/BAC)"> Aménagement examens (CFEE / BFEM / BAC)</label>
+            <label class="chk"><input type="checkbox" name="scolaire" value="Cours de soutien"> Cours de soutien</label>
+            <label class="chk"><input type="checkbox" name="scolaire" value="Réunions parents-staff"> Réunions parents–staff</label>
+            <label class="chk"><input type="checkbox" name="scolaire" value="Bourses / Aide sociale"> Bourses / Aide sociale</label>
+          </div>
+          <div class="field">
+            <label for="scol_notes">Précisions suivi scolaire, disciplinaire ou social</label>
+            <textarea class="ta" id="scol_notes" name="scol_notes" rows="2" placeholder="Commentaires éventuels..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 7 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">7</span>
+            <h3 class="sec-title">Compétitions, Projets Sportifs &amp; Outils Numériques (AFAM)</h3>
+          </div>
+          <span class="sec-sub">Rayonnement &amp; digital</span>
+        </div>
+        <div class="sec-body">
+          <div class="sub-title">7.1 Compétitions, matchs amicaux, détection &amp; camps</div>
+          <div class="check-box">
+            <label class="chk"><input type="checkbox" name="compet" value="Matchs amicaux inter-académies"> Matchs amicaux inter-académies</label>
+            <label class="chk"><input type="checkbox" name="compet" value="Tournois départementaux / régionaux"> Tournois départementaux / régionaux</label>
+            <label class="chk"><input type="checkbox" name="compet" value="Journées de détection"> Journées de détection</label>
+            <label class="chk"><input type="checkbox" name="compet" value="Camps de vacances"> Camps de vacances</label>
+            <label class="chk"><input type="checkbox" name="compet" value="Frais arbitrage & licences"> Frais d'arbitrage &amp; licences</label>
+          </div>
+          <div class="field">
+            <label for="compet_notes">Détails compétitions ou événements souhaités</label>
+            <textarea class="ta" id="compet_notes" name="compet_notes" rows="2" placeholder="Périodes, tournois visés, catégories..."></textarea>
+          </div>
+
+          <div class="sub-title">7.2 Plateforme AFAM &amp; outils numériques de terrain</div>
+          <div class="check-box">
+            <label class="chk"><input type="checkbox" name="afam" value="Comptes AFAM éducateurs"> Comptes AFAM éducateurs</label>
+            <label class="chk"><input type="checkbox" name="afam" value="Tablette / Smartphone terrain"> Tablette / Smartphone de terrain</label>
+            <label class="chk"><input type="checkbox" name="afam" value="Connexion internet terrain"> Connexion internet terrain</label>
+            <label class="chk"><input type="checkbox" name="afam" value="Caméra / Trépied analyse vidéo"> Caméra / Trépied analyse vidéo</label>
+            <label class="chk"><input type="checkbox" name="afam" value="Grilles évaluation joueurs AFAM"> Grilles d'évaluation AFAM</label>
+          </div>
+          <div class="field">
+            <label for="afam_notes">Besoins spécifiques sur AFAM</label>
+            <textarea class="ta" id="afam_notes" name="afam_notes" rows="2" placeholder="Présences, fiches joueurs, suivi médical, communication parents..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 8 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">8</span>
+            <h3 class="sec-title">Top 5 des Priorités Absolues (P1) &amp; Estimation Budgétaire</h3>
+          </div>
+          <span class="sec-sub">Calcul auto en FCFA</span>
+        </div>
+        <div class="sec-body">
+          <div class="tbl-wrap">
+            <table class="data-tbl">
+              <thead>
+                <tr>
+                  <th class="center" style="width: 7%;">Rang</th>
+                  <th style="width: 31%;">Besoin prioritaire identifié</th>
+                  <th style="width: 16%;">Domaine</th>
+                  <th class="center" style="width: 13%;">Échéance</th>
+                  <th style="width: 18%;">Impact attendu</th>
+                  <th class="center" style="width: 15%;">Estimation (FCFA)</th>
+                </tr>
+              </thead>
+              <tbody id="top5Body"></tbody>
+            </table>
+          </div>
+          <div class="total-bar">
+            <span>Total estimatif des priorités (FCFA — indicatif) :</span>
+            <strong id="budgetTotal">0 FCFA</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 9 ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">9</span>
+            <h3 class="sec-title">Observations Générales &amp; Coordination des 3 Directeurs Techniques</h3>
+          </div>
+        </div>
+        <div class="sec-body">
+          <div class="field">
+            <label for="obs_forts">9.1 Points forts actuels du pôle à consolider</label>
+            <textarea class="ta" id="obs_forts" name="obs_forts" rows="2" placeholder="Réussites pédagogiques, discipline, cohésion..."></textarea>
+          </div>
+          <div class="field">
+            <label for="obs_blocages">9.2 Contraintes ou blocages majeurs rencontrés sur le terrain</label>
+            <textarea class="ta" id="obs_blocages" name="obs_blocages" rows="2" placeholder="Manques critiques, créneaux, logistique..."></textarea>
+          </div>
+          <div class="field">
+            <label for="obs_coord">9.3 Propositions pour la coordination entre les 3 DT (projet de jeu commun, passerelles U5 → U19)</label>
+            <textarea class="ta" id="obs_coord" name="obs_coord" rows="2" placeholder="Réunions mensuelles, méthodologie partagée, suivi entre pôles..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 10 (PRINT SIGNATURES) ==================== -->
+      <section class="sec-card">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <span class="sec-num">10</span>
+            <h3 class="sec-title">Visas des 3 Directeurs Techniques &amp; Direction Générale</h3>
+          </div>
+        </div>
+        <div class="sec-body">
+          <div class="grid-3">
+            <div class="sig-card">
+              <h4>Directeur Technique 1</h4>
+              <div class="sig-pole">Pôle 1 — U5 à U13</div>
+              <input class="cell-inp" type="text" id="sig_dt1" name="sig_dt1" placeholder="Nom &amp; Prénom">
+              <div class="sig-pad">Visa / Signature</div>
+            </div>
+            <div class="sig-card gold">
+              <h4>Directeur Technique 2</h4>
+              <div class="sig-pole">Pôle 2 — U14 à U16</div>
+              <input class="cell-inp" type="text" id="sig_dt2" name="sig_dt2" placeholder="Nom &amp; Prénom">
+              <div class="sig-pad">Visa / Signature</div>
+            </div>
+            <div class="sig-card orange">
+              <h4>Directeur Technique 3</h4>
+              <div class="sig-pole">Pôle 3 — U17 à U19</div>
+              <input class="cell-inp" type="text" id="sig_dt3" name="sig_dt3" placeholder="Nom &amp; Prénom">
+              <div class="sig-pad">Visa / Signature</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PANNEAU D'ENVOI WHATSAPP / EMAIL / PDF ==================== -->
+      <section class="action-panel no-print">
+        <h3>Terminer et transmettre votre expression de besoins</h3>
+        <p>Votre saisie est compilée automatiquement en un message clair et structuré (uniquement les besoins renseignés), prêt à envoyer en 1 clic à la Direction de Yakaar de Rufisque.</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-wa" onclick="sendWhatsApp()">
+            <span>Envoyer sur WhatsApp à la Direction</span>
+          </button>
+          <button type="button" class="btn btn-copy" onclick="copySummary()">
+            <span>Copier le récapitulatif</span>
+          </button>
+          <button type="button" class="btn btn-pdf" onclick="window.print()">
+            <span>Imprimer / PDF</span>
+          </button>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-ghost" onclick="openPreview()">Aperçu du message avant envoi</button>
+          <button type="button" class="btn btn-ghost" onclick="sendEmail()">Envoyer par Email (yakaarclub@gmail.com)</button>
+          <button type="button" class="btn btn-ghost" onclick="resetForm()">Effacer et recommencer</button>
+        </div>
+      </section>
+
+    </form>
+
+    <footer class="club-footer">
+      <div><strong>Académie &amp; École de Football Yakaar de Rufisque</strong> · « Plus qu'un Club, Un Avenir ! »</div>
+      <div>Rufisque, Dakar, Sénégal · yakaarclub@gmail.com · +221 71 088 99 99</div>
+    </footer>
+  </div>
+</div>
+
+<!-- Barre flottante en bas (accès rapide sur mobile) -->
+<div class="bottom-bar no-print">
+  <div class="bottom-inner">
+    <div class="bottom-stats" id="bottomStats"><strong>0</strong> besoin(s) renseigné(s) · Total Top 5 : <strong>0 FCFA</strong></div>
+    <div class="bottom-actions">
+      <button type="button" class="btn btn-copy" onclick="openPreview()">Aperçu</button>
+      <button type="button" class="btn btn-wa" onclick="sendWhatsApp()">Envoyer WhatsApp</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modale d'aperçu du récapitulatif -->
+<dialog class="preview-modal" id="previewModal">
+  <div class="modal-head">
+    <h4>Aperçu du récapitulatif à transmettre</h4>
+    <button type="button" class="modal-close" onclick="document.getElementById('previewModal').close()" aria-label="Fermer">&times;</button>
+  </div>
+  <div class="modal-body">
+    <pre class="modal-pre" id="previewText"></pre>
+  </div>
+  <div class="modal-foot">
+    <button type="button" class="btn btn-copy" style="flex:none;" onclick="copySummary()">Copier le texte</button>
+    <button type="button" class="btn btn-wa" style="flex:none;" onclick="sendWhatsApp()">Ouvrir WhatsApp</button>
+  </div>
+</dialog>
+
+<script>
+(function() {
+  const STORAGE_KEY = 'yakaar_dt_besoins_v1';
+  const WA_NUMBER = '221710889999';
+  const CLUB_EMAIL = 'yakaarclub@gmail.com';
+
+  const CATEGORIES = ['U5','U6','U7','U8','U9','U10','U11','U12','U13','U14','U15','U16','U17','U18','U19','Gardiens','Féminines'];
+  const POLE_CATS = {
+    1: ['U5','U6','U7','U8','U9','U10','U11','U12','U13'],
+    2: ['U14','U15','U16'],
+    3: ['U17','U18','U19']
+  };
+
+  const MATERIEL = [
+    ['Ballons de football — Taille 3', 'U5 à U8 (initiation)'],
+    ['Ballons de football — Taille 4', 'U9 à U13 (formation)'],
+    ['Ballons de football — Taille 5', 'U14 à U19 (entraînement)'],
+    ['Ballons officiels de match', 'T4 / T5 compétition'],
+    ['Chasubles / Dossards (jeux de 10–15)', 'Vert, Jaune, Orange...'],
+    ['Coupelles / Plots plats (lots de 50)', 'Multicolores souples'],
+    ['Cônes de marquage (20–30 cm)', 'Rigides / perforés'],
+    ['Jalons / Piquets de slalom + socles', '1,60 m'],
+    ['Échelles de rythme & Cerceaux', 'Coordination / appuis'],
+    ['Haies d\'entraînement athlétique', '15 / 30 cm / réglables'],
+    ['Mini-buts pliables / Buts mobiles', 'Foot réduit 5v5 / 8v8'],
+    ['Filets de buts (remplacement)', 'Foot à 8 / Foot à 11'],
+    ['Matériel spécifique Gardiens de but', 'Gants, boucliers, cônes'],
+    ['Tableaux tactiques magnétiques', 'Avec aimants & feutres'],
+    ['Sifflets, chronomètres, pompes', '+ aiguilles, manomètre'],
+    ['Sacs / filets de transport ballons', 'Capacité 12–16 ballons'],
+    ['Mannequins / Mur de coups francs', 'Travail tactique / CPA']
+  ];
+
+  const TENUES = [
+    'Jeux de maillots de match (Dom./Ext.)',
+    'Shorts & chaussettes de match',
+    'Tenues d\'entraînement joueurs',
+    'Tenues complètes Gardiens de but',
+    'Tenues Staff / Éducateurs (polos, survêt.)',
+    'Chaussures / Crampons (aide sociale / staff)',
+    'Gourdes, porte-gourdes & sacs de sport'
+  ];
+
+  const RH = [
+    'Éducateurs / Coachs principaux',
+    'Entraîneurs adjoints / Assistants',
+    'Entraîneur spécifique Gardiens',
+    'Préparateur physique / Athlétique',
+    'Intendant / Responsable matériel',
+    'Analyste vidéo / Stagiaire STAPS'
+  ];
+
+  const INFRA = [
+    'Créneaux horaires & accès terrains (Paco Boy / Alioune Diop)',
+    'Surface de jeu, marquage des lignes & buts fixes',
+    'Éclairage (séances fin de journée)',
+    'Vestiaires, sanitaires & points d\'eau',
+    'Local de rangement sécurisé du matériel du pôle'
+  ];
+
+  const MED = [
+    'Trousse de premiers secours complète',
+    'Consommables (glace, froid, bandages...)',
+    'Présence infirmier / kiné (matchs & tournois)',
+    'Visites médicales & assurance joueurs'
+  ];
+
+  function prioHtml(name) {
+    return `<select class="prio-sel" name="${name}" onchange="onPrioChange(this)">
+      <option value="">Priorité...</option>
+      <option value="P1">P1 · Urgent</option>
+      <option value="P2">P2 · Important</option>
+      <option value="P3">P3 · Souhaitable</option>
+    </select>`;
+  }
+
+  // Build Categories checkboxes
+  const catBox = document.getElementById('catBox');
+  CATEGORIES.forEach(cat => {
+    const lbl = document.createElement('label');
+    lbl.className = 'chk';
+    lbl.innerHTML = `<input type="checkbox" name="cat" value="${cat}"> <span>${cat}</span>`;
+    catBox.appendChild(lbl);
+  });
+
+  // Build Section 2: Matériel
+  const matBody = document.getElementById('matBody');
+  MATERIEL.forEach(([name, hint], i) => {
+    const tr = document.createElement('tr');
+    tr.dataset.item = name;
+    tr.innerHTML = `
+      <td class="m-title"><span class="item-label">${name}</span><span class="item-hint">${hint}</span></td>
+      <td data-label="Stock actuel"><input class="cell-inp center" type="number" min="0" name="mat_${i}_stock" placeholder="0"></td>
+      <td data-label="Qté demandée"><input class="cell-inp center" type="number" min="0" name="mat_${i}_qte" placeholder="0"></td>
+      <td data-label="Priorité">${prioHtml(`mat_${i}_prio`)}</td>
+      <td data-label="Observations"><input class="cell-inp" type="text" name="mat_${i}_obs" placeholder="Précisions..."></td>`;
+    matBody.appendChild(tr);
+  });
+  for (let k = 1; k <= 2; k++) {
+    const tr = document.createElement('tr');
+    tr.dataset.custom = `mat_custom_${k}`;
+    tr.innerHTML = `
+      <td class="m-title" data-label="Autre matériel (${k})"><input class="cell-inp" type="text" name="mat_c${k}_nom" placeholder="Autre matériel (${k})..."></td>
+      <td data-label="Stock actuel"><input class="cell-inp center" type="number" min="0" name="mat_c${k}_stock" placeholder="0"></td>
+      <td data-label="Qté demandée"><input class="cell-inp center" type="number" min="0" name="mat_c${k}_qte" placeholder="0"></td>
+      <td data-label="Priorité">${prioHtml(`mat_c${k}_prio`)}</td>
+      <td data-label="Observations"><input class="cell-inp" type="text" name="mat_c${k}_obs" placeholder="Précisions..."></td>`;
+    matBody.appendChild(tr);
+  }
+
+  // Build Section 3: Tenues
+  const tenuesBody = document.getElementById('tenuesBody');
+  TENUES.forEach((name, i) => {
+    const tr = document.createElement('tr');
+    tr.dataset.item = name;
+    tr.innerHTML = `
+      <td class="m-title"><span class="item-label">${name}</span></td>
+      <td data-label="Bénéficiaires"><input class="cell-inp" type="text" name="ten_${i}_ben" placeholder="Catég. / Staff"></td>
+      <td data-label="Tailles"><input class="cell-inp" type="text" name="ten_${i}_taille" placeholder="Ex. S, M, L"></td>
+      <td data-label="Quantité"><input class="cell-inp center" type="number" min="0" name="ten_${i}_qte" placeholder="0"></td>
+      <td data-label="Priorité">${prioHtml(`ten_${i}_prio`)}</td>
+      <td data-label="Observations"><input class="cell-inp" type="text" name="ten_${i}_obs" placeholder="..."></td>`;
+    tenuesBody.appendChild(tr);
+  });
+
+  // Build Section 4: RH
+  const rhBody = document.getElementById('rhBody');
+  RH.forEach((name, i) => {
+    const tr = document.createElement('tr');
+    tr.dataset.item = name;
+    tr.innerHTML = `
+      <td class="m-title"><span class="item-label">${name}</span></td>
+      <td data-label="Catégorie(s)"><input class="cell-inp" type="text" name="rh_${i}_cat" placeholder="Ex. U11–U13"></td>
+      <td data-label="Actuel"><input class="cell-inp center" type="number" min="0" name="rh_${i}_act" placeholder="0"></td>
+      <td data-label="Besoin +"><input class="cell-inp center" type="number" min="0" name="rh_${i}_bes" placeholder="0"></td>
+      <td data-label="Profil / Licence"><input class="cell-inp" type="text" name="rh_${i}_prof" placeholder="Ex. Licence CAF C"></td>
+      <td data-label="Priorité">${prioHtml(`rh_${i}_prio`)}</td>`;
+    rhBody.appendChild(tr);
+  });
+
+  // Build Section 5: Infra
+  const infraBody = document.getElementById('infraBody');
+  INFRA.forEach((name, i) => {
+    const tr = document.createElement('tr');
+    tr.dataset.item = name;
+    tr.innerHTML = `
+      <td class="m-title"><span class="item-label">${name}</span></td>
+      <td data-label="État actuel">
+        <select class="cell-inp" name="inf_${i}_etat">
+          <option value="">—</option>
+          <option value="Bon">Bon</option>
+          <option value="Moyen">À améliorer</option>
+          <option value="Critique">Critique</option>
+        </select>
+      </td>
+      <td data-label="Besoin précis"><input class="cell-inp" type="text" name="inf_${i}_bes" placeholder="Décrivez le besoin..."></td>
+      <td data-label="Priorité">${prioHtml(`inf_${i}_prio`)}</td>`;
+    infraBody.appendChild(tr);
+  });
+
+  // Build Section 6: Médical
+  const medBody = document.getElementById('medBody');
+  MED.forEach((name, i) => {
+    const tr = document.createElement('tr');
+    tr.dataset.item = name;
+    tr.innerHTML = `
+      <td class="m-title"><span class="item-label">${name}</span></td>
+      <td data-label="Disponible ?">
+        <select class="cell-inp" name="med_${i}_disp">
+          <option value="">—</option>
+          <option value="Oui">Oui</option>
+          <option value="Non">Non</option>
+        </select>
+      </td>
+      <td data-label="Quantité / Détail"><input class="cell-inp" type="text" name="med_${i}_det" placeholder="Quantité / détail..."></td>
+      <td data-label="Priorité">${prioHtml(`med_${i}_prio`)}</td>`;
+    medBody.appendChild(tr);
+  });
+
+  // Build Section 8: Top 5
+  const top5Body = document.getElementById('top5Body');
+  for (let r = 1; r <= 5; r++) {
+    const badgeCls = r <= 3 ? 'badge-p1' : 'badge-p2';
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td class="m-title" style="text-align:center;"><span class="badge ${badgeCls}">Priorité #${r}</span></td>
+      <td data-label="Besoin prioritaire"><input class="cell-inp" type="text" name="top_${r}_bes" placeholder="Décrire le besoin #${r}..."></td>
+      <td data-label="Domaine">
+        <select class="cell-inp" name="top_${r}_dom">
+          <option value="">Choisir...</option>
+          <option>Matériel</option>
+          <option>Tenues</option>
+          <option>RH / Staff</option>
+          <option>Infrastructures</option>
+          <option>Logistique / Bus</option>
+          <option>Médical</option>
+          <option>Compétitions</option>
+          <option>AFAM / Digital</option>
+        </select>
+      </td>
+      <td data-label="Échéance"><input class="cell-inp center" type="text" name="top_${r}_ech" placeholder="Ex. Immédiat"></td>
+      <td data-label="Impact attendu"><input class="cell-inp" type="text" name="top_${r}_imp" placeholder="Impact sportif..."></td>
+      <td data-label="Estimation (FCFA)"><input class="cell-inp right budget-inp" type="number" min="0" step="5000" name="top_${r}_cout" placeholder="0"></td>`;
+    top5Body.appendChild(tr);
+  }
+
+  // Helpers
+  window.onPrioChange = function(el) {
+    el.classList.remove('p1', 'p2', 'p3');
+    if (el.value === 'P1') el.classList.add('p1');
+    else if (el.value === 'P2') el.classList.add('p2');
+    else if (el.value === 'P3') el.classList.add('p3');
+    saveDraft();
+  };
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+  }
+
+  window.selectPole = function(n) {
+    [1, 2, 3].forEach(k => {
+      document.getElementById('btnPole' + k).classList.toggle('active', k === n);
+      document.getElementById('pole_' + k).checked = (k === n);
+    });
+    document.querySelectorAll('input[name="cat"]').forEach(cb => {
+      cb.checked = POLE_CATS[n].includes(cb.value);
+    });
+    saveDraft();
+    showToast(`Pôle ${n} sélectionné (${POLE_CATS[n][0]} à ${POLE_CATS[n][POLE_CATS[n].length - 1]})`);
+  };
+
+  function val(name) {
+    const el = document.querySelector(`[name="${name}"]`);
+    return el ? el.value.trim() : '';
+  }
+  function checkedVals(name) {
+    return Array.from(document.querySelectorAll(`input[name="${name}"]:checked`)).map(c => c.value);
+  }
+
+  function updateStats() {
+    let total = 0;
+    document.querySelectorAll('.budget-inp').forEach(inp => {
+      const n = parseFloat(inp.value);
+      if (!isNaN(n) && n > 0) total += n;
+    });
+    const formatted = total.toLocaleString('fr-FR') + ' FCFA';
+    document.getElementById('budgetTotal').textContent = formatted;
+
+    // Count filled items across sections
+    let count = 0;
+    MATERIEL.forEach((_, i) => { if (val(`mat_${i}_qte`) || val(`mat_${i}_obs`)) count++; });
+    for (let k = 1; k <= 2; k++) { if (val(`mat_c${k}_nom`)) count++; }
+    TENUES.forEach((_, i) => { if (val(`ten_${i}_qte`) || val(`ten_${i}_ben`)) count++; });
+    RH.forEach((_, i) => { if (val(`rh_${i}_bes`) || val(`rh_${i}_prof`)) count++; });
+    INFRA.forEach((_, i) => { if (val(`inf_${i}_bes`) || val(`inf_${i}_etat`) === 'Critique') count++; });
+    MED.forEach((_, i) => { if (val(`med_${i}_det`) || val(`med_${i}_disp`) === 'Non') count++; });
+    for (let r = 1; r <= 5; r++) { if (val(`top_${r}_bes`)) count++; }
+
+    document.getElementById('bottomStats').innerHTML =
+      `<strong>${count}</strong> besoin(s) renseigné(s) · Total Top 5 : <strong>${formatted}</strong>`;
+  }
+
+  // Auto-save to localStorage
+  function saveDraft() {
+    const data = {};
+    const form = document.getElementById('needsForm');
+    form.querySelectorAll('input, textarea, select').forEach(el => {
+      if (!el.name) return;
+      if (el.type === 'checkbox') {
+        if (!data[el.name]) data[el.name] = [];
+        if (el.checked) data[el.name].push(el.value);
+      } else {
+        data[el.name] = el.value;
+      }
+    });
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      const st = document.getElementById('saveStatus');
+      st.innerHTML = '<span class="save-dot"></span><span>Brouillon sauvegardé</span>';
+    } catch (e) {}
+    updateStats();
+  }
+
+  function loadDraft() {
+    // Set default date = today if empty
+    const dtDate = document.getElementById('dt_date');
+    if (dtDate && !dtDate.value) {
+      dtDate.value = new Date().toISOString().slice(0, 10);
+    }
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) {
+        updateStats();
+        return;
+      }
+      const data = JSON.parse(raw);
+      const form = document.getElementById('needsForm');
+      form.querySelectorAll('input, textarea, select').forEach(el => {
+        if (!el.name || !(el.name in data)) return;
+        if (el.type === 'checkbox') {
+          el.checked = Array.isArray(data[el.name]) && data[el.name].includes(el.value);
+        } else {
+          el.value = data[el.name];
+          if (el.classList.contains('prio-sel')) {
+            el.classList.remove('p1', 'p2', 'p3');
+            if (el.value === 'P1') el.classList.add('p1');
+            else if (el.value === 'P2') el.classList.add('p2');
+            else if (el.value === 'P3') el.classList.add('p3');
+          }
+        }
+      });
+      // Sync top pole pills
+      [1, 2, 3].forEach(k => {
+        document.getElementById('btnPole' + k).classList.toggle('active', document.getElementById('pole_' + k).checked);
+      });
+    } catch (e) {}
+    updateStats();
+  }
+
+  // Build structured summary text for WhatsApp & Email
+  function buildSummaryText() {
+    const lines = [];
+    lines.push('⚽ *EXPRESSION DE BESOINS — YAKAAR DE RUFISQUE*');
+    lines.push(`📅 Saison : ${val('dt_saison') || '2026–2027'} | Date : ${val('dt_date') || 'Non précisée'}`);
+    lines.push('────────────────────────');
+
+    // 1. Identification
+    lines.push('*1. DIRECTEUR TECHNIQUE & PÔLE*');
+    lines.push(`• Nom : ${val('dt_nom') || '(Non renseigné)'}`);
+    if (val('dt_tel')) lines.push(`• Tél. : ${val('dt_tel')}`);
+    if (val('dt_licence')) lines.push(`• Licence : ${val('dt_licence')}`);
+    const poles = checkedVals('pole');
+    lines.push(`• Pôle : ${poles.length ? poles.join(', ') : '(Non sélectionné)'}`);
+    const cats = checkedVals('cat');
+    if (cats.length) lines.push(`• Catégories : ${cats.join(', ')}`);
+    const effParts = [];
+    if (val('eff_actuel')) effParts.push(`Actuel : ${val('eff_actuel')} joueurs`);
+    if (val('eff_cible')) effParts.push(`Cible : ${val('eff_cible')}`);
+    if (val('nb_coachs')) effParts.push(`Coachs : ${val('nb_coachs')}`);
+    if (val('nb_seances')) effParts.push(`${val('nb_seances')} séances/sem.`);
+    if (effParts.length) lines.push(`• Effectifs : ${effParts.join(' | ')}`);
+    const sites = checkedVals('site');
+    if (val('site_autre')) sites.push(val('site_autre'));
+    if (sites.length) lines.push(`• Site(s) : ${sites.join(', ')}`);
+    if (val('diagnostic')) lines.push(`• Diagnostic : ${val('diagnostic')}`);
+
+    // 2. Matériel
+    const matLines = [];
+    MATERIEL.forEach(([name], i) => {
+      const qte = val(`mat_${i}_qte`);
+      const st = val(`mat_${i}_stock`);
+      const pr = val(`mat_${i}_prio`);
+      const obs = val(`mat_${i}_obs`);
+      if (qte || obs || pr) {
+        const parts = [];
+        if (qte) parts.push(`Qté: ${qte}`);
+        if (st) parts.push(`Stock: ${st}`);
+        if (pr) parts.push(`[${pr}]`);
+        if (obs) parts.push(`— ${obs}`);
+        matLines.push(`• ${name} : ${parts.join(' ')}`);
+      }
+    });
+    for (let k = 1; k <= 2; k++) {
+      const nom = val(`mat_c${k}_nom`);
+      if (nom) {
+        const parts = [];
+        if (val(`mat_c${k}_qte`)) parts.push(`Qté: ${val(`mat_c${k}_qte`)}`);
+        if (val(`mat_c${k}_prio`)) parts.push(`[${val(`mat_c${k}_prio`)}]`);
+        if (val(`mat_c${k}_obs`)) parts.push(`— ${val(`mat_c${k}_obs`)}`);
+        matLines.push(`• ${nom} : ${parts.join(' ')}`);
+      }
+    }
+    if (val('mat_notes')) matLines.push(`• Note matériel : ${val('mat_notes')}`);
+    if (matLines.length) {
+      lines.push('');
+      lines.push('*2. MATÉRIEL PÉDAGOGIQUE*');
+      lines.push(...matLines);
+    }
+
+    // 3. Tenues
+    const tenLines = [];
+    TENUES.forEach((name, i) => {
+      const ben = val(`ten_${i}_ben`), t = val(`ten_${i}_taille`), q = val(`ten_${i}_qte`), pr = val(`ten_${i}_prio`), o = val(`ten_${i}_obs`);
+      if (ben || t || q || pr || o) {
+        const parts = [];
+        if (q) parts.push(`Qté: ${q}`);
+        if (ben) parts.push(`(${ben})`);
+        if (t) parts.push(`Tailles: ${t}`);
+        if (pr) parts.push(`[${pr}]`);
+        if (o) parts.push(`— ${o}`);
+        tenLines.push(`• ${name} : ${parts.join(' ')}`);
+      }
+    });
+    if (tenLines.length) {
+      lines.push('');
+      lines.push('*3. TENUES & ÉQUIPEMENTS*');
+      lines.push(...tenLines);
+    }
+
+    // 4. RH & Formation
+    const rhLines = [];
+    RH.forEach((name, i) => {
+      const cat = val(`rh_${i}_cat`), act = val(`rh_${i}_act`), bes = val(`rh_${i}_bes`), prof = val(`rh_${i}_prof`), pr = val(`rh_${i}_prio`);
+      if (cat || bes || prof || pr) {
+        const parts = [];
+        if (bes) parts.push(`+${bes}`);
+        if (act) parts.push(`(actuel: ${act})`);
+        if (cat) parts.push(cat);
+        if (prof) parts.push(`— ${prof}`);
+        if (pr) parts.push(`[${pr}]`);
+        rhLines.push(`• ${name} : ${parts.join(' ')}`);
+      }
+    });
+    const forms = checkedVals('formation');
+    if (forms.length) rhLines.push(`• Formations souhaitées : ${forms.join(', ')}`);
+    if (val('form_notes')) rhLines.push(`• Détails formation : ${val('form_notes')}`);
+    if (rhLines.length) {
+      lines.push('');
+      lines.push('*4. RESSOURCES HUMAINES & FORMATION*');
+      lines.push(...rhLines);
+    }
+
+    // 5. Infra & Logistique
+    const infLines = [];
+    INFRA.forEach((name, i) => {
+      const et = val(`inf_${i}_etat`), b = val(`inf_${i}_bes`), pr = val(`inf_${i}_prio`);
+      if (et || b || pr) {
+        const parts = [];
+        if (et) parts.push(`État: ${et}`);
+        if (pr) parts.push(`[${pr}]`);
+        if (b) parts.push(`— ${b}`);
+        infLines.push(`• ${name} : ${parts.join(' ')}`);
+      }
+    });
+    if (val('log_bus')) infLines.push(`• Bus Yakaar : ${val('log_bus')}`);
+    if (val('log_heb')) infLines.push(`• Hébergement / Hydratation : ${val('log_heb')}`);
+    if (infLines.length) {
+      lines.push('');
+      lines.push('*5. INFRASTRUCTURES & LOGISTIQUE*');
+      lines.push(...infLines);
+    }
+
+    // 6. Médical & Étude
+    const medLines = [];
+    MED.forEach((name, i) => {
+      const d = val(`med_${i}_disp`), det = val(`med_${i}_det`), pr = val(`med_${i}_prio`);
+      if (d || det || pr) {
+        const parts = [];
+        if (d) parts.push(`Dispo: ${d}`);
+        if (pr) parts.push(`[${pr}]`);
+        if (det) parts.push(`— ${det}`);
+        medLines.push(`• ${name} : ${parts.join(' ')}`);
+      }
+    });
+    const scol = checkedVals('scolaire');
+    if (scol.length) medLines.push(`• Étude & Formation : ${scol.join(', ')}`);
+    if (val('scol_notes')) medLines.push(`• Précisions scolaires : ${val('scol_notes')}`);
+    if (medLines.length) {
+      lines.push('');
+      lines.push('*6. MÉDICAL & ÉTUDE / FORMATION*');
+      lines.push(...medLines);
+    }
+
+    // 7. Compétitions & AFAM
+    const cLines = [];
+    const comp = checkedVals('compet');
+    if (comp.length) cLines.push(`• Compétitions : ${comp.join(', ')}`);
+    if (val('compet_notes')) cLines.push(`• Détails compétitions : ${val('compet_notes')}`);
+    const afam = checkedVals('afam');
+    if (afam.length) cLines.push(`• Outils AFAM : ${afam.join(', ')}`);
+    if (val('afam_notes')) cLines.push(`• Besoins AFAM : ${val('afam_notes')}`);
+    if (cLines.length) {
+      lines.push('');
+      lines.push('*7. COMPÉTITIONS & AFAM*');
+      lines.push(...cLines);
+    }
+
+    // 8. Top 5
+    const topLines = [];
+    let total = 0;
+    for (let r = 1; r <= 5; r++) {
+      const b = val(`top_${r}_bes`);
+      if (b) {
+        const dom = val(`top_${r}_dom`), ech = val(`top_${r}_ech`), c = parseFloat(val(`top_${r}_cout`));
+        if (!isNaN(c) && c > 0) total += c;
+        const extras = [];
+        if (dom) extras.push(dom);
+        if (ech) extras.push(`Échéance: ${ech}`);
+        if (!isNaN(c) && c > 0) extras.push(`${c.toLocaleString('fr-FR')} FCFA`);
+        topLines.push(`${r}. ${b}${extras.length ? ' (' + extras.join(' | ') + ')' : ''}`);
+      }
+    }
+    if (topLines.length) {
+      lines.push('');
+      lines.push('*8. TOP 5 PRIORITÉS ABSOLUES*');
+      lines.push(...topLines);
+      if (total > 0) lines.push(`💰 *Total estimatif : ${total.toLocaleString('fr-FR')} FCFA*`);
+    }
+
+    // 9. Observations
+    const obsLines = [];
+    if (val('obs_forts')) obsLines.push(`• Points forts : ${val('obs_forts')}`);
+    if (val('obs_blocages')) obsLines.push(`• Blocages : ${val('obs_blocages')}`);
+    if (val('obs_coord')) obsLines.push(`• Coordination 3 DT : ${val('obs_coord')}`);
+    if (obsLines.length) {
+      lines.push('');
+      lines.push('*9. OBSERVATIONS & COORDINATION*');
+      lines.push(...obsLines);
+    }
+
+    lines.push('');
+    lines.push('_Envoyé depuis le formulaire Direction Technique — Yakaar de Rufisque_');
+    return lines.join('\n');
+  }
+
+  window.openPreview = function() {
+    document.getElementById('previewText').textContent = buildSummaryText();
+    document.getElementById('previewModal').showModal();
+  };
+
+  window.copySummary = async function() {
+    const text = buildSummaryText();
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast('Récapitulatif copié ! Vous pouvez le coller dans WhatsApp.');
+    } catch (e) {
+      openPreview();
+      showToast('Sélectionnez et copiez le texte dans l\'aperçu.');
+    }
+  };
+
+  window.sendWhatsApp = async function() {
+    if (!val('dt_nom')) {
+      showToast('Merci d\'indiquer votre Nom & Prénom (Section 1)');
+      document.getElementById('dt_nom').focus();
+      return;
+    }
+    const text = buildSummaryText();
+    // WhatsApp URLs work best under ~3800 encoded characters; if longer, copy full text first
+    const encoded = encodeURIComponent(text);
+    if (encoded.length > 4200) {
+      try { await navigator.clipboard.writeText(text); } catch (e) {}
+      alert('Votre fiche est très complète ! Le texte intégral a été copié automatiquement.\n\nWhatsApp va s\'ouvrir : faites simplement "Coller" dans la discussion de la Direction.');
+      window.open(`https://wa.me/${WA_NUMBER}`, '_blank', 'noopener');
+    } else {
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encoded}`, '_blank', 'noopener');
+    }
+  };
+
+  window.sendEmail = function() {
+    const poles = checkedVals('pole').join(', ') || 'Direction Technique';
+    const nom = val('dt_nom') || 'DT';
+    const subject = encodeURIComponent(`Expression de Besoins — ${poles} — ${nom} (Yakaar de Rufisque)`);
+    const body = encodeURIComponent(buildSummaryText().replace(/\*/g, ''));
+    window.location.href = `mailto:${CLUB_EMAIL}?subject=${subject}&body=${body}`;
+  };
+
+  window.resetForm = function() {
+    if (!confirm('Effacer toutes vos réponses enregistrées dans ce formulaire ?')) return;
+    localStorage.removeItem(STORAGE_KEY);
+    document.getElementById('needsForm').reset();
+    document.querySelectorAll('.prio-sel').forEach(s => s.classList.remove('p1', 'p2', 'p3'));
+    [1, 2, 3].forEach(k => document.getElementById('btnPole' + k).classList.remove('active'));
+    document.getElementById('dt_date').value = new Date().toISOString().slice(0, 10);
+    updateStats();
+    showToast('Formulaire réinitialisé.');
+  };
+
+  // Attach auto-save listener
+  const form = document.getElementById('needsForm');
+  form.addEventListener('input', saveDraft);
+  form.addEventListener('change', saveDraft);
+
+  // Init
+  loadDraft();
+})();
+</script>
+</body>
+</html>
