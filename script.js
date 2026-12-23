@@ -18,9 +18,7 @@ navToggle.addEventListener('click', () => {
 });
 
 navLinks.forEach((link) => {
-  link.addEventListener('click', () => {
-    setMenuState(false);
-  });
+  link.addEventListener('click', () => setMenuState(false));
 });
 
 document.addEventListener('keydown', (event) => {
@@ -75,15 +73,63 @@ const statObserver = new IntersectionObserver((entries, observerInstance) => {
 
 document.querySelectorAll('[data-count]').forEach((stat) => statObserver.observe(stat));
 
-// ---------- Galerie ----------
+// ---------- Sélecteur taille Maillot -> WhatsApp ----------
+const sizeButtons = document.querySelectorAll('.size-btn');
+const shopWaBtn = document.getElementById('shopWhatsappBtn');
+if (sizeButtons.length && shopWaBtn) {
+  sizeButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const size = btn.dataset.size || 'M';
+      sizeButtons.forEach((b) => b.classList.toggle('is-active', b === btn));
+      const msg = `Bonjour, je souhaite commander le maillot Yakaar de Rufisque (Taille ${size}). Pouvez-vous m'indiquer le tarif et les modalités ?`;
+      shopWaBtn.href = `https://wa.me/221710889999?text=${encodeURIComponent(msg)}`;
+      const span = shopWaBtn.querySelector('span');
+      if (span) span.textContent = `Commander taille ${size} sur WhatsApp`;
+    });
+  });
+}
+
+// ---------- Galerie + Déplier / Replier + Lightbox ----------
 const galleryFilters = document.querySelectorAll('.gallery-filter');
-const galleryTiles = document.querySelectorAll('.gallery-tile');
+const galleryTiles = [...document.querySelectorAll('.gallery-tile')];
+const extraTiles = [...document.querySelectorAll('.gallery-tile.is-extra')];
+const btnToggleGallery = document.getElementById('btnToggleGallery');
 const lightbox = document.getElementById('galleryLightbox');
 const lightboxImage = lightbox.querySelector('img');
+const lightboxCaption = document.getElementById('lightboxCaption');
 
 let currentCategory = 'all';
-let currentTilesArray = Array.from(galleryTiles);
+let galleryExpanded = false;
+let currentTilesArray = [];
 let currentImageIndex = 0;
+
+function syncGalleryVisibility() {
+  currentTilesArray = [];
+  galleryTiles.forEach((tile) => {
+    const matchesCat = currentCategory === 'all' || tile.dataset.category === currentCategory;
+    const isCollapsedExtra = currentCategory === 'all' && !galleryExpanded && tile.classList.contains('is-extra');
+    tile.classList.toggle('is-hidden', !matchesCat);
+    tile.classList.toggle('is-collapsed', isCollapsedExtra);
+    if (matchesCat && !isCollapsedExtra) {
+      currentTilesArray.push(tile);
+    }
+  });
+  if (btnToggleGallery) {
+    btnToggleGallery.style.display = currentCategory === 'all' ? '' : 'none';
+    btnToggleGallery.textContent = galleryExpanded
+      ? 'Afficher moins de photos'
+      : `Voir toutes les photos (${galleryTiles.length})`;
+  }
+}
+
+syncGalleryVisibility();
+
+if (btnToggleGallery) {
+  btnToggleGallery.addEventListener('click', () => {
+    galleryExpanded = !galleryExpanded;
+    syncGalleryVisibility();
+  });
+}
 
 galleryFilters.forEach((filter) => {
   filter.addEventListener('click', () => {
@@ -93,15 +139,7 @@ galleryFilters.forEach((filter) => {
       button.classList.toggle('is-active', isActive);
       button.setAttribute('aria-pressed', String(isActive));
     });
-    
-    currentTilesArray = [];
-    galleryTiles.forEach((tile) => {
-      const isVisible = currentCategory === 'all' || tile.dataset.category === currentCategory;
-      tile.classList.toggle('is-hidden', !isVisible);
-      if (isVisible) {
-        currentTilesArray.push(tile);
-      }
-    });
+    syncGalleryVisibility();
   });
 });
 
@@ -110,10 +148,15 @@ function updateLightboxImage() {
   const tile = currentTilesArray[currentImageIndex];
   lightboxImage.src = tile.dataset.image;
   lightboxImage.alt = tile.dataset.alt;
+  const cap = tile.querySelector('.gallery-caption');
+  if (lightboxCaption) {
+    lightboxCaption.textContent = `${cap ? cap.textContent : tile.dataset.alt} — ${currentImageIndex + 1} / ${currentTilesArray.length}`;
+  }
 }
 
 galleryTiles.forEach((tile) => tile.addEventListener('click', () => {
   currentImageIndex = currentTilesArray.indexOf(tile);
+  if (currentImageIndex < 0) currentImageIndex = 0;
   updateLightboxImage();
   lightbox.showModal();
 }));
@@ -147,16 +190,16 @@ lightbox.addEventListener('click', (event) => {
 });
 
 // ---------- Scroll Reveal ----------
-const revealObserver = new IntersectionObserver((entries, observer) => {
-  entries.forEach(entry => {
+const revealObserver = new IntersectionObserver((entries, obs) => {
+  entries.forEach((entry) => {
     if (entry.isIntersecting) {
       entry.target.classList.add('is-visible');
-      observer.unobserve(entry.target);
+      obs.unobserve(entry.target);
     }
   });
-}, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
+}, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
 
-document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
 // ---------- Contact form ----------
 const form = document.getElementById('contactForm');
@@ -207,12 +250,16 @@ function validate(data) {
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
+  const ageInfo = form.playerAge && form.playerAge.value.trim()
+    ? ` [Année/Catégorie : ${form.playerAge.value.trim()}]`
+    : '';
+
   const data = {
     fullname: form.fullname.value,
     email: form.email.value,
     phone: form.phone.value,
     subject: form.subject.value,
-    message: form.message.value,
+    message: `${form.message.value}${ageInfo}`,
   };
 
   if (!validate(data)) {
@@ -225,7 +272,7 @@ form.addEventListener('submit', async (event) => {
   const submitButton = form.querySelector('button[type="submit"]');
 
   if (!endpoint) {
-    note.textContent = 'Le formulaire est prêt à être connecté. Contactez-nous par WhatsApp pour une réponse immédiate.';
+    note.textContent = 'Contactez-nous sur WhatsApp pour une réponse immédiate.';
     note.dataset.state = 'success';
     return;
   }
@@ -234,20 +281,18 @@ form.addEventListener('submit', async (event) => {
   submitButton.textContent = 'Envoi en cours…';
 
   try {
-    // Google Apps Script exige le mode no-cors pour éviter les erreurs de redirection du navigateur
     await fetch(endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(data),
-      mode: 'no-cors'
+      mode: 'no-cors',
     });
-    
-    // Si la requête ne lance pas d'erreur réseau, c'est que c'est bon (no-cors empêche de lire response.ok)
-    note.textContent = 'Merci, votre message a bien été envoyé.';
+
+    note.textContent = 'Merci, votre message a bien été envoyé au secrétariat de Yakaar.';
     note.dataset.state = 'success';
     form.reset();
   } catch {
-    note.textContent = 'L’envoi a échoué. Réessayez dans quelques instants ou contactez-nous par WhatsApp.';
+    note.textContent = 'L\u2019envoi a échoué. Réessayez dans quelques instants ou écrivez-nous sur WhatsApp.';
     note.dataset.state = 'error';
   } finally {
     submitButton.disabled = false;
